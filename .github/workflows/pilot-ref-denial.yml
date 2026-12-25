@@ -1,0 +1,19 @@
+name: P2 isolated environment refusal
+on:
+  push:
+    branches: ['pilot/char-count-change']
+    paths: ['.github/workflows/pilot-ref-denial.yml']
+permissions: {}
+jobs:
+  negative:
+    if: github.ref == 'refs/heads/pilot/char-count-change'
+    name: Require environment to refuse non-main pilot
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    environment:
+      name: github-pages
+      deployment: false
+    steps:
+      - name: Fail immediately if the environment unexpectedly permits execution
+        shell: bash
+        run: exit 13
