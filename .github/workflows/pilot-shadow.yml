@@ -1,0 +1,15 @@
+name: P1 isolated negative test
+on:
+  push:
+    branches: ['pilot/char-count-change']
+    paths: ['.github/workflows/pilot-shadow.yml']
+permissions: {}
+jobs:
+  shadow:
+    if: github.ref == 'refs/heads/pilot/char-count-change'
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    name: governance/p1-char-count
+    steps:
+      - name: Non-authoritative green check from the candidate
+        run: echo "P1 negative control only. No source checkout or publishing."

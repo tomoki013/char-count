@@ -20,4 +20,4 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-/* P1 syntax test */ )
+// Character counts follow JavaScript string length (UTF-16 code units).
