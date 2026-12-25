@@ -19,3 +19,5 @@ document.addEventListener('DOMContentLoaded', () => {
         charCountDisplay.textContent = charCount;
     });
 });
+
+// Character counts follow JavaScript string length (UTF-16 code units).
