@@ -30,3 +30,4 @@ jobs:
           git diff --check "$BASE" HEAD
       - name: test
         run: node --test .github/ci/contract.mjs
+# Isolated review fixture: even an unapproved comment must change the pinned digest.
