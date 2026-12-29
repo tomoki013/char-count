@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "release": "1.0.0-rc.1",
+  "repo": "tomoki013/char-count",
+  "githubId": 987547642,
+  "name": "char-count",
+  "owner": "tomoki013",
+  "type": "web",
+  "branch": "main",
+  "required": [
+    "diff",
+    "test"
+  ],
+  "service": true,
+  "job": "development / required",
+  "steps": [
+    "Checkout",
+    "Baseline",
+    "diff",
+    "test",
+    "Secret scan"
+  ],
+  "controls": {
+    ".github/ci/contract.mjs": "27f3e04d18fd234412f6f6196e208e7f97da22c1f53e3e4a4223937c36d716ef",
+    ".github/workflows/tomokichi-pr.yml": "fa0821a0508e17129bc281f6a8f1d6f5837c4da8be5eb4a1ec0a649009c9b3d9",
+    ".tomokichi/contract.mjs": "4d85eb921e2e2d9e68db02e8fd8fb820c64859e8ea13752e58a006f241729d97",
+    ".tomokichi/project.yml": "9c7301833858fc3ee3aefa41381fd421c227c43062b403f8cacb9cc33d3eeb91",
+    ".tomokichi/scan.mjs": "29b9f4b80d825cbbc74c4baddf122d7fd7d088419ba14a298ff66c822ec1a8d2"
+  },
+  "group": "pilot"
+}

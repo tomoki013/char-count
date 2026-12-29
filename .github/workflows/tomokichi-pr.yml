@@ -15,10 +15,12 @@ jobs:
     timeout-minutes: 6
     steps:
       - name: Checkout
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
           fetch-depth: 2
+      - name: Baseline
+        run: node .tomokichi/contract.mjs
       - name: diff
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
@@ -30,3 +32,5 @@ jobs:
           git diff --check "$BASE" HEAD
       - name: test
         run: node --test .github/ci/contract.mjs
+      - name: Secret scan
+        run: node .tomokichi/scan.mjs

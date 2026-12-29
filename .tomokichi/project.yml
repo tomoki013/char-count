@@ -12,16 +12,18 @@
     "required": [
       "diff",
       "test"
-    ]
+    ],
+    "commands": {
+      "test": "node --test .github/ci/contract.mjs"
+    }
   },
-  "maturity": "production",
+  "mcp": {
+    "allowed": []
+  },
   "production": {
     "enabled": true
   },
   "operations": {
     "level": "small-production"
-  },
-  "mcp": {
-    "allowed": []
   }
 }
