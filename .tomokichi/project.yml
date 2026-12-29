@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "project": {
+    "name": "char-count",
+    "owner": "tomoki013",
+    "type": "web"
+  },
+  "repository": {
+    "default_branch": "main"
+  },
+  "checks": {
+    "required": [
+      "diff",
+      "test"
+    ],
+    "commands": {
+      "test": "node --test .github/ci/contract.mjs"
+    }
+  },
+  "mcp": {
+    "allowed": []
+  },
+  "production": {
+    "enabled": true
+  },
+  "operations": {
+    "level": "small-production"
+  }
+}
