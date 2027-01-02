@@ -25,7 +25,7 @@
     ".github/workflows/tomokichi-pr.yml": "fa0821a0508e17129bc281f6a8f1d6f5837c4da8be5eb4a1ec0a649009c9b3d9",
     ".tomokichi/contract.mjs": "4d85eb921e2e2d9e68db02e8fd8fb820c64859e8ea13752e58a006f241729d97",
     ".tomokichi/project.yml": "9c7301833858fc3ee3aefa41381fd421c227c43062b403f8cacb9cc33d3eeb91",
-    ".tomokichi/scan.mjs": "29b9f4b80d825cbbc74c4baddf122d7fd7d088419ba14a298ff66c822ec1a8d2"
+    ".tomokichi/scan.mjs": "c474224fd83689af583ae61568e4981eaec5151fb2f060d7b4f3da4f41b8e65d"
   },
   "group": "pilot"
 }
